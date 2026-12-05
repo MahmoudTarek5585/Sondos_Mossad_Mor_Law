@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>طاقة الخوادم | قانون مور وطاقة الخوادم</title>
+<meta name="description" content="مشروع بحثي عن علاقة قانون مور باستهلاك الطاقة في مراكز البيانات.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header><nav aria-label="التنقل الرئيسي">
+<b>قانون مور وطاقة الخوادم</b>
+<a href="index.html">الرئيسية</a>
+<a href="moore.html">قانون مور</a>
+<a href="energy.html" aria-current="page">طاقة الخوادم</a>
+<a href="solutions.html">الحلول</a>
+<a href="conclusion.html">الخلاصة والمراجع</a>
+</nav></header>
+<main>
+<h1>طاقة الخوادم</h1>
+<p class="lead">مراكز البيانات تستهلك حاليًا حوالي 1–1.5% من كهرباء العالم، وتتوقع الوكالة الدولية للطاقة (IEA) أن يتضاعف استهلاكها تقريبًا بحلول 2030 مع نمو الذكاء الاصطناعي.</p>
+<h2>أين تذهب الكهرباء؟</h2>
+<div class="grid">
+<div class="card"><h3>الحوسبة</h3><p>الخوادم والمعالجات وكروت GPU والذاكرة. هذا هو الشغل المفيد.</p></div>
+<div class="card"><h3>التبريد</h3><p>كل واط يدخل الخادم يخرج حرارة، والتبريد يستهلك جزءًا كبيرًا من الباقي.</p></div>
+<div class="card"><h3>الشبكة والتوزيع</h3><p>سويتشات، UPS، ومحوّلات الجهد، وكلها لها فقد في الطاقة.</p></div>
+</div>
+<h2>مقياس PUE</h2>
+<p><b>PUE = إجمالي طاقة المنشأة ÷ طاقة معدات تكنولوجيا المعلومات.</b> القيمة 1.0 مثالية، وكلما زادت زاد الهدر. المتوسط العالمي في استطلاعات Uptime Institute حوالي 1.5–1.6، أما المراكز الكبيرة الحديثة فتصل إلى حوالي 1.1–1.2.</p>
+<section class="calc" aria-labelledby="c2">
+<h2 id="c2" style="margin-top:0">احسب استهلاك مركز بيانات</h2>
+<label for="kw">حمل أجهزة IT (كيلوواط)</label>
+<input id="kw" type="number" min="0" value="1000">
+<label for="pue">قيمة PUE</label>
+<input id="pue" type="number" min="1" step="0.05" value="1.5">
+<p>الاستهلاك السنوي الكلي: <output id="total" class="hot"></output> كيلوواط·ساعة</p>
+<p style="margin-bottom:0">منها طاقة ذهبت للتبريد والتوزيع وليس للحوسبة: <output id="over" class="hot"></output> كيلوواط·ساعة</p>
+</section>
+<p style="color:var(--mut)">الحساب: حمل IT × PUE × 8760 ساعة في السنة (تشغيل مستمر).</p>
+<div class="pn"><a href="moore.html">السابق: قانون مور</a><a href="solutions.html">التالي: الحلول</a></div>
+</main>
+<footer>مشروع بحثي في مادة البرمجة والذكاء الاصطناعي — إعداد: سندس مسعد</footer>
+<script src="assets/script.js"></script>
+</body>
+</html>

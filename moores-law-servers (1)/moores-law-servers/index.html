@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الرئيسية | قانون مور وطاقة الخوادم</title>
+<meta name="description" content="مشروع بحثي عن علاقة قانون مور باستهلاك الطاقة في مراكز البيانات.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header><nav aria-label="التنقل الرئيسي">
+<b>قانون مور وطاقة الخوادم</b>
+<a href="index.html" aria-current="page">الرئيسية</a>
+<a href="moore.html">قانون مور</a>
+<a href="energy.html">طاقة الخوادم</a>
+<a href="solutions.html">الحلول</a>
+<a href="conclusion.html">الخلاصة والمراجع</a>
+</nav></header>
+<main>
+<h1>كل ما صغرت الشرائح، كبرت فاتورة الكهرباء</h1>
+<p class="lead">قانون مور جعل الحواسيب أسرع وأرخص لخمسين عامًا. النتيجة: حوسبة أكثر في كل مكان، ومراكز بيانات تستهلك كهرباء بحجم دول. هذا الموقع يشرح العلاقة بين الاثنين.</p>
+<section class="calc" aria-labelledby="c1">
+<h2 id="c1" style="margin-top:0">كم ترانزستور في الشريحة الواحدة؟</h2>
+<p>اختر سنة. التقدير يبدأ من Intel 4004 عام 1971 (حوالي 2,300 ترانزستور) ويتضاعف كل سنتين.</p>
+<label for="year">السنة: <b id="year-label">2022</b></label>
+<input id="year" type="range" min="1971" max="2030" value="2022">
+<output id="moore-out" for="year" aria-live="polite"></output>
+<p style="color:var(--mut);margin-bottom:0">للمقارنة: شريحة Apple M1 Ultra (2022) فيها حوالي 114 مليار ترانزستور.</p>
+</section>
+<div class="grid">
+<a class="card" href="moore.html"><h3>قانون مور</h3><p>من أين جاء، وهل ما زال يعمل؟</p></a>
+<a class="card" href="energy.html"><h3>طاقة الخوادم</h3><p>أين تذهب الكهرباء في مركز البيانات؟</p></a>
+<a class="card" href="solutions.html"><h3>الحلول</h3><p>كيف نحصل على حوسبة أكثر بطاقة أقل؟</p></a>
+<a class="card" href="conclusion.html"><h3>الخلاصة والمراجع</h3><p>أهم النتائج ومصادر البحث.</p></a>
+</div>
+</main>
+<footer>مشروع بحثي في مادة البرمجة والذكاء الاصطناعي — إعداد: سندس مسعد</footer>
+<script src="assets/script.js"></script>
+</body>
+</html>

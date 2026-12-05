@@ -1,0 +1,34 @@
+:root{--bg:#eef1ec;--ink:#14213d;--mut:#4a5568;--card:#fff;--line:#cfd6cc;--teal:#0f8f7e;--amber:#c98a00;--hot:#b4452c}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1522;--ink:#e8edf5;--mut:#9aa8bd;--card:#16203a;--line:#2a3756;--teal:#3fd0bb;--amber:#f0b429;--hot:#ff8a65}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.9 "IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif}
+a{color:var(--teal)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+header{border-bottom:1px solid var(--line);background:var(--card)}
+nav{max-width:1000px;margin:auto;padding:10px 20px;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+nav b{margin-inline-end:auto}
+nav a{text-decoration:none;color:var(--ink);padding:4px 2px;border-bottom:3px solid transparent}
+nav a[aria-current]{border-color:var(--teal);font-weight:700}
+main{max-width:1000px;margin:auto;padding:32px 20px 60px}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.3;margin:.2em 0}
+h2{font-size:1.6rem;margin:1.8em 0 .4em}
+p,li{max-width:68ch}
+.lead{font-size:1.2rem;color:var(--mut)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin:18px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 20px}
+.card h3{margin:.2em 0}
+.calc{background:var(--card);border:2px solid var(--teal);border-radius:14px;padding:22px;margin:24px 0}
+.calc output{display:block;font-size:clamp(2rem,6vw,3.4rem);font-weight:700;color:var(--teal);line-height:1.2}
+.calc label{display:block;margin:10px 0 4px}
+input[type=range]{width:100%;accent-color:var(--teal)}
+input[type=number]{font:inherit;padding:6px 10px;width:9em;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.hot{color:var(--hot);font-weight:700}
+table{border-collapse:collapse;width:100%;background:var(--card)}
+th,td{border:1px solid var(--line);padding:8px 12px;text-align:start}
+th{background:var(--bg)}
+.tl{list-style:none;padding:0;border-inline-start:3px solid var(--teal);margin:20px 0}
+.tl li{padding:0 18px 14px;position:relative}
+.tl b{color:var(--amber)}
+.tbl{overflow-x:auto}
+.pn{display:flex;justify-content:space-between;margin-top:40px;gap:10px}
+footer{text-align:center;color:var(--mut);padding:24px;border-top:1px solid var(--line);font-size:.9rem}
